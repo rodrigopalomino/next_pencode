@@ -1,0 +1,55 @@
+#card_1 {
+  position: relative;
+  background: none;
+}
+
+#cardContent_1 > * {
+  z-index: 2;
+  position: relative;
+}
+
+#cuadro_1 {
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+  width: 96.7%;
+  height: 90%;
+  background: #1e1f26;
+  z-index: 1;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+#card_1:hover #cuadro_1 {
+  width: 100%;
+  height: 100%;
+}
+
+/* ========== */
+#card_2 {
+  position: relative;
+  background: none;
+}
+
+#cardContent_2 > * {
+  z-index: 2;
+  position: relative;
+}
+
+#cuadro_2 {
+  position: absolute;
+  right: 0px;
+  top: 10%;
+  bottom: 11.5%;
+  width: 92%;
+  background: #1e1f26;
+  z-index: 1;
+  border-radius: 10px;
+  transition: top 0.5s ease, bottom 0.5s ease, width 0.5s ease;
+}
+
+#card_2:hover #cuadro_2 {
+  top: 0;
+  bottom: 0;
+  width: 100%;
+}
